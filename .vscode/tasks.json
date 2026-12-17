@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CO2: Install + Train + Start GUI",
+      "type": "shell",
+      "command": "bash -lc 'cd \"${workspaceFolder}\" && if [ ! -x .venv/bin/python ]; then bash ./setup/install.sh; else ./.venv/bin/python scripts/install.py --check || bash ./setup/install.sh; fi && ./.venv/bin/python co2_capture_ml_pipeline.py && ./.venv/bin/python scripts/launcher.py'",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "focus": true,
+        "showReuseMessage": false,
+        "clear": false
+      }
+    },
+    {
+      "label": "CO2: Start GUI only",
+      "type": "shell",
+      "command": "bash -lc 'cd \"${workspaceFolder}\" && ./.venv/bin/python scripts/launcher.py'",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "focus": true
+      }
+    }
+  ]
+}

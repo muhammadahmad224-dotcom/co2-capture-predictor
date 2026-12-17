@@ -1,0 +1,67 @@
+{
+  "target": "CO2 Capacity (mmol/g)",
+  "feature_columns": [
+    "Support",
+    "Amine 1 or Additive 1",
+    "MW or Mn (g/mol)",
+    "Organic Content on Adsorbent Basis (%)",
+    "N Content on Adsorbent Basis (mmol/g)",
+    "Amine 2 or Additve 2",
+    "Addtive 3",
+    "Amine 2 or Additive 2  to Amine 1 Ratio",
+    "Additive 3 to Amine 1 Ratio",
+    "OH to N ratio",
+    "BET Surface Area of Solid Support (m2g-1)",
+    "Pore Volume of Solid Support (cm3g-1)",
+    "Average Pore Diameters (nm)",
+    "Relative Humidity (%)",
+    "CO2 Concentration (vol%)",
+    "Flow Rate (mL/min)",
+    "Adsorption Time (min)",
+    "Adsorption Temperature (\u2103)",
+    "Amine_Fraction_1",
+    "Amine_Fraction_2",
+    "Amine_Fraction_3"
+  ],
+  "numeric_features": [
+    "MW or Mn (g/mol)",
+    "Organic Content on Adsorbent Basis (%)",
+    "N Content on Adsorbent Basis (mmol/g)",
+    "Amine 2 or Additive 2  to Amine 1 Ratio",
+    "Additive 3 to Amine 1 Ratio",
+    "OH to N ratio",
+    "BET Surface Area of Solid Support (m2g-1)",
+    "Pore Volume of Solid Support (cm3g-1)",
+    "Average Pore Diameters (nm)",
+    "Relative Humidity (%)",
+    "CO2 Concentration (vol%)",
+    "Flow Rate (mL/min)",
+    "Adsorption Time (min)",
+    "Adsorption Temperature (\u2103)",
+    "Amine_Fraction_1",
+    "Amine_Fraction_2",
+    "Amine_Fraction_3"
+  ],
+  "categorical_features": [
+    "Support",
+    "Amine 1 or Additive 1",
+    "Amine 2 or Additve 2",
+    "Addtive 3"
+  ],
+  "best_params": {
+    "model__n_estimators": "500",
+    "model__min_samples_split": "2",
+    "model__min_samples_leaf": "1",
+    "model__max_features": "0.7",
+    "model__max_depth": "30"
+  },
+  "test_metrics": {
+    "R2": 0.8958551239909026,
+    "RMSE": 0.4422288555752489,
+    "MAE": 0.2867880818239913
+  },
+  "cv_rmse_optimised": 0.47055679982608983,
+  "cv_rmse_ridge": 0.678381253689972,
+  "train_rows": 1066,
+  "test_rows": 267
+}

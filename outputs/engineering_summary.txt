@@ -1,0 +1,43 @@
+CO2 CAPTURE ON AMINE-FUNCTIONALISED SOLIDS - MODEL SUMMARY
+============================================================
+Rows used: 1333 | Train: 1066 | Test: 267
+Target: CO2 Capacity (mmol/g) (mean = 1.899, std = 1.417 mmol/g)
+
+PERFORMANCE (test set)
+  Ridge baseline : R2 = 0.7884, RMSE = 0.6303, MAE = 0.4912
+  Optimised RF   : R2 = 0.8959, RMSE = 0.4422, MAE = 0.2868
+  Improvement    : Delta R2 = +0.1074, Delta RMSE = -0.1881 mmol/g
+
+TOP DRIVERS
+  Organic Content on Adsorbent Basis (%): 29.1% of total importance
+  N Content on Adsorbent Basis (mmol/g): 14.1% of total importance
+  Pore Volume of Solid Support (cm3g-1): 9.3% of total importance
+  CO2 Concentration (vol%): 9.1% of total importance
+  Average Pore Diameters (nm): 8.3% of total importance
+  Adsorption Temperature (℃): 7.0% of total importance
+  MW or Mn (g/mol): 4.4% of total importance
+  Amine 1 or Additive 1: 4.4% of total importance
+
+PHYSICAL MEANING
+1. Organic content and N content dominate: they represent the amine loading
+   and the density of CO2-reactive nitrogen sites. More amine sites raise
+   capacity until steric/accessibility limits are reached.
+2. Pore volume and pore diameter are the next controls: they govern how
+   easily CO2 reaches the amine sites inside the support.
+3. Adsorption temperature shows a weak positive marginal trend in this
+   literature dataset (about +0.2 mmol/g from 30 to 100 C). This is the
+   opposite of the exothermic equilibrium expectation and is most likely
+   confounding: high-temperature tests were run on different, high-capacity
+   sorbents. It should not be read as a causal temperature effect.
+4. Higher CO2 concentration increases the driving force and therefore the
+   equilibrium capacity.
+5. The test RMSE of 0.442 mmol/g is about 23.3% of the mean capacity; this is the
+   expected prediction uncertainty for a literature-mined dataset.
+6. The gap between Ridge and Random Forest shows that the capacity is
+   strongly non-linear in the material/process descriptors.
+
+LIMITATIONS
+- Data are compiled from many independent studies (52 DOIs); batch effects
+  and unreported variables remain.
+- Predictions are valid for interpolation inside the training ranges.
+- Feature importance is predictive, not causal.

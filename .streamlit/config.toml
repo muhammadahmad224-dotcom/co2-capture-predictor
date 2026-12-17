@@ -1,0 +1,16 @@
+[theme]
+primaryColor = "#0066CC"
+backgroundColor = "#F5F5F7"
+secondaryBackgroundColor = "#FBFBFD"
+textColor = "#1D1D1F"
+font = "sans serif"
+
+[server]
+maxUploadSize = 50
+enableStaticServing = true
+# Avoid the "install watchdog / xcode-select" warning for beginners.
+# The launchers override this to "poll" for the local dev build.
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false

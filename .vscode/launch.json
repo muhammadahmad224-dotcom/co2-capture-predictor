@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run CO2 capture pipeline",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/co2_capture_ml_pipeline.py",
+            "console": "integratedTerminal",
+            "env": {
+                "MPLBACKEND": "Agg",
+                "CO2_PIPELINE_N_JOBS": "1"
+            }
+        }
+    ]
+}

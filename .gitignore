@@ -1,0 +1,28 @@
+# Virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+
+# Release output and offline wheel cache
+dist/
+dist-offline/
+wheels/
+
+# Generated launchers (recreated by the installer)
+launchers/
+.create_shortcut.ps1
+
+# Runtime data and logs (keep dataset.csv and outputs/*.csv)
+data/backups/
+data/uploads/
+data/dataset_original.csv
+outputs/logs/
+.streamlit/secrets.toml
+*.log
+
+# OS noise
+.DS_Store
+Thumbs.db
